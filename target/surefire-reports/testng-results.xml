@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="3" failed="1" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-25T19:19:07 IST" name="Suite" finished-at="2026-01-25T19:20:18 IST" duration-ms="70439">
+    <groups>
+      <group name="Purchase">
+        <method signature="SubmitOrderTest_Final.submitOrder(java.util.HashMap)[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" name="submitOrder" class="com.veenarecordsinc.tests.SubmitOrderTest_Final"/>
+      </group> <!-- Purchase -->
+      <group name="ErrorHandeling">
+        <method signature="ErrorValidations.LoginErrorValidation()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" name="LoginErrorValidation" class="com.veenarecordsinc.tests.ErrorValidations"/>
+      </group> <!-- ErrorHandeling -->
+    </groups>
+    <test started-at="2026-01-25T19:19:07 IST" name="Error Validation Test" finished-at="2026-01-25T19:19:58 IST" duration-ms="50677">
+      <class name="com.veenarecordsinc.tests.ErrorValidations">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:07 IST" name="launchApplication" finished-at="2026-01-25T19:19:17 IST" duration-ms="9534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:17 IST" name="LoginErrorValidation" finished-at="2026-01-25T19:19:18 IST" duration-ms="1319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:18 IST" name="tearDown" finished-at="2026-01-25T19:19:18 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:18 IST" name="launchApplication" finished-at="2026-01-25T19:19:23 IST" duration-ms="4580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginProductValidation()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:23 IST" name="LoginProductValidation" finished-at="2026-01-25T19:19:57 IST" duration-ms="34094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginProductValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.veenarecordsinc.tests.ErrorValidations@76b1e9b8]" started-at="2026-01-25T19:19:57 IST" name="tearDown" finished-at="2026-01-25T19:19:58 IST" duration-ms="669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.veenarecordsinc.tests.ErrorValidations -->
+    </test> <!-- Error Validation Test -->
+    <test started-at="2026-01-25T19:19:07 IST" name="Submit Order Test" finished-at="2026-01-25T19:20:18 IST" duration-ms="70439">
+      <class name="com.veenarecordsinc.tests.SubmitOrderTest_Final">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:19:08 IST" name="launchApplication" finished-at="2026-01-25T19:19:16 IST" duration-ms="8754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:19:16 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-25T19:19:53 IST" duration-ms="36380" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=SitaramHanuman@123, product=ZARA COAT 3, email=veenarecordsinc@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:19:53 IST" name="tearDown" finished-at="2026-01-25T19:19:53 IST" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:19:53 IST" name="launchApplication" finished-at="2026-01-25T19:19:58 IST" duration-ms="5319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:19:58 IST" name="submitOrder" data-provider="getData" finished-at="2026-01-25T19:20:17 IST" duration-ms="18754" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=IamKing@123, product=ADIDAS ORIGINAL, email=prateekverma@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.cssSelector: .ta-results (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\MYPC~1\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56910}, goog:processID: 8416, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56910/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aae6c773d4ac8e33d12b4d2ce0c11e35]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .ta-results (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\MYPC~1\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56910}, goog:processID: 8416, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56910/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: aae6c773d4ac8e33d12b4d2ce0c11e35
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at com.veenarecordsinc.AbstractComponents.AbstractComponents.waitForTheElementToAppear(AbstractComponents.java:35)
+at com.veenarecordsinc.pageobjects.CheckoutPage.selectcountry(CheckoutPage.java:45)
+at com.veenarecordsinc.tests.SubmitOrderTest_Final.submitOrder(SubmitOrderTest_Final.java:56)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:20:17 IST" name="tearDown" finished-at="2026-01-25T19:20:18 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]" started-at="2026-01-25T19:20:18 IST" name="OrderHistoryTest" finished-at="2026-01-25T19:20:18 IST" depends-on-methods="com.veenarecordsinc.tests.SubmitOrderTest_Final.submitOrder" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method com.veenarecordsinc.tests.SubmitOrderTest_Final.OrderHistoryTest() on instance com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c depends on not successfully finished methods 
+[com.veenarecordsinc.tests.SubmitOrderTest_Final.submitOrder() on instance com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method com.veenarecordsinc.tests.SubmitOrderTest_Final.OrderHistoryTest() on instance com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c depends on not successfully finished methods 
+[com.veenarecordsinc.tests.SubmitOrderTest_Final.submitOrder() on instance com.veenarecordsinc.tests.SubmitOrderTest_Final@312aa7c]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+      </class> <!-- com.veenarecordsinc.tests.SubmitOrderTest_Final -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
